@@ -1,8 +1,8 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "BANANA LOCK サポート・プライバシーポリシー",
-  description: "スマホ制限アプリ BANANA LOCK のお問い合わせ先とプライバシーポリシー。",
+  title: "Banana Lock サポート・プライバシーポリシー",
+  description: "スマホ制限アプリ Banana Lock のお問い合わせ先とプライバシーポリシー。",
   alternates: { canonical: "https://877hand.com/banana-lock" },
 }
 
@@ -19,7 +19,7 @@ export default function BananaLockPage() {
   return (
     <main className="min-h-screen bg-white px-5 py-12 text-neutral-900">
       <div className="mx-auto max-w-xl leading-8">
-        <h1 className="text-3xl font-bold tracking-tight">BANANA LOCK</h1>
+        <h1 className="text-3xl font-bold tracking-tight">Banana Lock</h1>
         <p className="mt-3">選んだ時間のあいだ、iPhoneのアプリとウェブサイトを使えなくするアプリです。</p>
 
         <h2 id="support" className="mt-12 text-xl font-bold">サポート・お問い合わせ</h2>
